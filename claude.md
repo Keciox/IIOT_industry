@@ -1,0 +1,1 @@
+Uczę się IIoT, plan jest w PLAN.md. Mam Windowsa z WSL2 (Ubuntu) i Dockerem. Misja 1 poprawiona, zaczynam Misję 2. Nie pisz za mnie kodu i nie edytuj moich plików, tylko mów, czego brakuje i co poprawić. Gdy napiszę „skończone”, sprawdź misję z PLAN.md i uruchom testy.

@@ -1,0 +1,5 @@
+services:
+  fabryka:
+    build: .
+    volumes:
+      - ./data:/data
